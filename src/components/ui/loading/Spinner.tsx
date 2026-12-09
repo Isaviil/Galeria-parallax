@@ -1,4 +1,4 @@
-import { cn } from "@/app/lib/utils";
+import { cn } from "../../../lib/utils";
 
 const sizes = {
   xs: "h-3 w-3 border-2",
