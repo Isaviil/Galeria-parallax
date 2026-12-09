@@ -1,0 +1,87 @@
+@import "tailwindcss/index.css";
+
+:root {
+  --color-border-focus: #2563eb;
+  --color-ring-focus: #2563eb33;
+  --color-brand-cream: #fffdfb;
+  --color-regular-text: #000000;
+  --color-black: #ffffff;
+
+  --color-page-background: #f5f3fa;
+  --color-background-primary: #f9f6f0;
+  --color-background-secondary: #f3eee7;
+
+  --color-accent-primary: #facf59;
+  --color-accent-secondary: #e9bf04;
+
+  --color-dark: #cccccc;
+  --color-gray: #a0a0a0;
+
+  --color-component-background: #faf6f0;
+  --color-border: #e8e0d5;
+
+  --color-accent-light: #88260d;
+  --color-accent-orange: #da0ba6;
+  --color-light: #fac42fe5;
+  --color-accent-soft: #cf3014;
+
+  --color-overlay-light: #f3eee7;
+  --color-purple-overlay: #ecf383d7;
+  --color-light-gray: #f1f1f1d2;
+
+  --color-highlight: #435811;
+  --color-overlay-dark: #e9e6e6c2;
+  --color-overlay-dark-light: #d8d8d857;
+
+  --color-footer-background: #faf6f0;
+  --color-full-white: #ffffff;
+
+  --color-steel-ball: #facf59;
+  --color-steel-ball-secondary: #e5f13ad7;
+
+  --color-toast-success: #eae3d9;
+  --color-table-header-solid: #faf6f0;
+}
+
+.dark {
+  --color-border-focus: #38bdf866;
+  --color-ring-focus: #38bdf814;
+  --color-regular-text: #ffffff;
+  --color-black: #000000;
+
+  --color-page-background: #121027;
+  --color-background-primary: #131618e7;
+  --color-background-secondary: #111821;
+
+  --color-accent-primary: #d63d00;
+  --color-accent-secondary: #5c1e07;
+
+  --color-details: #e4e4e4;
+  --color-dark: #222222;
+  --color-gray: #474747;
+
+  --color-component-background: #101a257a;
+  --color-border: #1e2328;
+
+  --color-accent-light: #f0481e;
+  --color-accent-orange: #f7a950;
+  --color-light: #e5e6e7da;
+  --color-accent-soft: #ff8f72;
+
+  --color-overlay-light: #d9d9d963;
+  --color-purple-overlay: #3221506e;
+  --color-light-gray: #ebeaecec;
+
+  --color-highlight: #fffb11;
+  --color-overlay-dark: #0000009c;
+  --color-overlay-dark-light: #0e0d0d57;
+
+  --color-footer-background: #0d0f11e7;
+  --color-full-white: #ffffff;
+
+  --color-steel-ball: #861d63;
+  --color-steel-ball-secondary: #1a4ba7;
+
+  --color-toast-success: #1b1226;
+  --color-table-header-solid: #111827;
+}
