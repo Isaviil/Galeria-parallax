@@ -68,7 +68,7 @@ export default function Hero() {
   }, []);
 
   return (
-    <header className="hero relative h-[100vh] w-full max-w-[2440px] overflow-hidden">
+    <header className="hero relative h-[100vh] w-full max-w-[3440px] overflow-hidden">
       <div className="hero__top relative h-full w-full z-10">
         <Overlay mix="difference" color="#a8676767" />
         <div className="hero__top__img h-full w-full">
